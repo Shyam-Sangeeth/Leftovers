@@ -171,9 +171,9 @@ blank: say so and check later, it isn't a bug.
 
 ## State on 2026-12-11
 
-- The README was reorganised for a new reader: Requirements (no download yet), Using it (a walk-through, then the
-  other buttons and the row menu), The groups, How it decides, Deleting, Its files, Building. Keep that order; a new
-  button or group goes in Using it or The groups. Added what it had missed: **Untick all**, **Stop ignoring**, the
+- The README was reorganised for a new reader: Requirements, Download (since the 0.1.0 release on 2026-12-12), Using
+  it (a walk-through, then the other buttons and the row menu), The groups, How it decides, Moving to the Recycle Bin,
+  Its files, Building. Keep that order; a new button or group goes in Using it or The groups. Added what it had missed: **Untick all**, **Stop ignoring**, the
   full cache and save-marker lists, and that system folders show under In use rather than "never listed". The
   CHANGELOG's 0.1.0 now lists Untick all and Stop ignoring (both there since the first version).
 - A code review (10 findings, all checked against the code) and the fixes: see `Scanner.cs`, Temp rows, `Settings.cs`
