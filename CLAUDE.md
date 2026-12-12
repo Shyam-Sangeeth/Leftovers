@@ -184,6 +184,11 @@ blank: say so and check later, it isn't a bug.
   settings warning on the scan line, and snapshots (the session was disconnected, so they came out blank).
   `docs/window.png` still matches: the window's look didn't change.
 
+## State on 2026-12-12
+
+- First commit, pushed on the user's request to a new **public** repo, github.com/Shyam-Sangeeth/Leftovers (the
+  user's choice), with a description and topics. The "nothing committed" notes above are history. No release yet.
+
 ## Not done yet (ideas, none promised)
 
 - Revo Uninstaller's other ideas, left out on 2026-12-10: uninstalling apps from Leftovers, browser and "tracks"
