@@ -187,7 +187,13 @@ blank: say so and check later, it isn't a bug.
 ## State on 2026-12-12
 
 - First commit, pushed on the user's request to a new **public** repo, github.com/Shyam-Sangeeth/Leftovers (the
-  user's choice), with a description and topics. The "nothing committed" notes above are history. No release yet.
+  user's choice), with a description and topics. The "nothing committed" notes above are history.
+- **0.1.0 released** (tag `v0.1.0`), the user's request. The CHANGELOG's Unreleased section and the old unreleased
+  0.1.0 were merged into one 0.1.0 entry, since no one had a build before. The asset is one framework-dependent
+  single-file exe, `Leftovers-<version>-x64.exe` (about 330 KB; needs the .NET 10 Desktop Runtime), from the
+  `dotnet publish` line in the README's Building. No MSI yet (see Not done yet). To release: bump `<Version>` in the
+  csproj, add the CHANGELOG entry, publish, run `--scan` with the published exe, then tag and `gh release create`
+  with the CHANGELOG entry as notes (ask the user first).
 
 ## Not done yet (ideas, none promised)
 

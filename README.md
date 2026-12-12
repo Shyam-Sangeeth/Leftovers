@@ -24,7 +24,12 @@ confirm.
 - Administrator rights only for folders in `Program Files`, `ProgramData` and Windows' Temp folder: when you tick one,
   a **Restart as administrator** button appears.
 
-There is no download or installer yet; build it from the source (see [Building](#building)).
+## Download
+
+Download `Leftovers-<version>-x64.exe` from the [latest release](https://github.com/Shyam-Sangeeth/Leftovers/releases/latest)
+and run it. There is nothing to install: it's one file, and its settings live in `%APPDATA%\Leftovers` (see
+[Its files](#its-files)). The file isn't signed, so Windows SmartScreen may stop it the first time; click
+**More info**, then **Run anyway**.
 
 ## Using it
 
@@ -142,6 +147,8 @@ Needs the .NET 10 SDK. There are no unit tests: check a change to the matching w
 
 ```powershell
 dotnet build -c Release          # bin\Release\net10.0-windows\Leftovers.exe
+dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:DebugType=None -o publish
+                                 # publish\Leftovers.exe: the single file a release ships
 ```
 
 Headless modes, for checking changes without opening the window:
