@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>Leftovers</AssemblyName>
+    <Version>0.1.0</Version>
+    <Product>Leftovers</Product>
+    <Company>Shyam Sangeeth</Company>
+    <RootNamespace>Leftovers</RootNamespace>
+    <!-- WPF Fluent theme (ThemeMode) is still marked experimental. -->
+    <NoWarn>$(NoWarn);WPF0001</NoWarn>
+    <DefaultItemExcludes>$(DefaultItemExcludes);publish\**;tools\**</DefaultItemExcludes>
+    <!-- Explorer, taskbar and Start icon. Make it again with Assets\make-icons.ps1. -->
+    <ApplicationIcon>Assets\Leftovers.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\Leftovers.ico" />
+  </ItemGroup>
+
+</Project>

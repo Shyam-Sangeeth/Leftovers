@@ -1,0 +1,15 @@
+<!-- Leftovers' logo: a folder with a bite out of its corner and two crumbs falling from it, over the app's summary bar
+     (leftovers green, changed lately amber, game saves blue, caches pink). Drawn on a 256 x 256 grid; make-icons.ps1
+     draws the same design into the PNGs and Leftovers.ico. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs><mask id="bite"><rect width="256" height="256" fill="#fff"/>
+    <circle cx="196" cy="74" r="22" fill="#000"/><circle cx="212" cy="102" r="20" fill="#000"/><circle cx="175" cy="60" r="16" fill="#000"/></mask></defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="#1d2226"/>
+  <path mask="url(#bite)" fill="#00b894" d="M44 66a13 13 0 0 1 13-13h42l17 17h69a13 13 0 0 1 13 13v84a13 13 0 0 1-13 13H57a13 13 0 0 1-13-13Z"/>
+  <rect x="205" y="42" width="17" height="17" rx="5" fill="#00b894" transform="rotate(18 213 50)"/>
+  <rect x="221" y="80" width="12" height="12" rx="4" fill="#00b894" opacity="0.8" transform="rotate(-14 227 86)"/>
+  <rect x="44" y="196" width="70" height="18" rx="6" fill="#00b894"/>
+  <rect x="120" y="196" width="34" height="18" rx="6" fill="#f2a600"/>
+  <rect x="160" y="196" width="24" height="18" rx="6" fill="#257de0"/>
+  <rect x="190" y="196" width="8" height="18" rx="4" fill="#ee7fac"/>
+</svg>
